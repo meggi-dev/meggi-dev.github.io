@@ -256,7 +256,8 @@ footer a:hover { color: var(--text); }
   .hero { padding: 56px 0 40px; }
   section { padding: 60px 0; }
   .g4, .g2, .proof { grid-template-columns: 1fr; }
-  .code pre { font-size: 13px; padding: 18px; }
+  .code { container-type: inline-size; }
+  .code pre { font-size: min(13px, calc((100cqi - 30px) / 29.5)); padding: 18px 14px; }
   .wrap { width: min(var(--max), 100% - 32px); }
 }
 </style>
